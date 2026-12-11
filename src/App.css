@@ -37,6 +37,18 @@
 }
 
 
+/* Hero */
+.hero-title{
+    color: rgb(187, 67, 24);
+}
+.cta-btn{
+background-color: rgb(6, 95, 6) !important;
+color: whitesmoke !important;
+padding: 10px 40px!important;
+}
+.description img{
+    border-radius:270px 270px 0px 0px ;
+}
 
 /* Navbar media queries */
 @media (min-width: 768px) and (max-width: 991px) {
