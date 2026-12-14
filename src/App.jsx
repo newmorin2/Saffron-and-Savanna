@@ -5,6 +5,7 @@ import NavBar from './components/NavBar'
 import Hero from './components/Hero'
 import Intro from './components/Intro'
 import MenuHighlights from './components/MenuHighlights'
+import OurStory from './components/OurStory'
 
 function App() {
   return(
@@ -13,6 +14,7 @@ function App() {
       <Hero />
       <Intro />
       <MenuHighlights />
+      <OurStory />
     </div>
   )
 }

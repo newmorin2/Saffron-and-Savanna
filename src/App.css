@@ -103,7 +103,7 @@ padding: 10px 40px!important;
     background-image:linear-gradient(
         rgba(0, 0, 0, 0.541),
         rgba(0, 0, 0, 0.541)
-    ),url('/public/images/lebanese-food-3.jpg');
+    ),url('/images/lebanese-food-3.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -119,6 +119,21 @@ padding: 10px 40px!important;
     font-family:Georgia, 'Times New Roman', Times, serif;
 }
 
+/* Our Story */
+.story-bg{
+    background-color: rgb(246, 237, 218);
+}
+.story-image img{
+    border-radius:270px 270px 0px 0px ;
+}
+.story-title{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+.story-text q{
+    font-size: 28px;
+    background-color: rgb(223, 103, 56);
+}
 
 /* Navbar media queries */
 @media (min-width: 768px) and (max-width: 991px) {
