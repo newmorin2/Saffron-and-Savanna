@@ -97,9 +97,27 @@ padding: 10px 40px!important;
 .food img{
     border-radius:270px 270px 0px 0px ;
 }
-
-
-
+.image-divider{
+    width: calc(100% + 6rem);
+    margin-left: -3rem;
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.541),
+        rgba(0, 0, 0, 0.541)
+    ),url('/public/images/lebanese-food-3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 50vh;
+}
+.image-divider-text{
+    font-size: 80px;
+    color: whitesmoke;
+    font-weight: bold;
+    padding: 30px;
+}
+.image-divider span{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
 
 
 /* Navbar media queries */

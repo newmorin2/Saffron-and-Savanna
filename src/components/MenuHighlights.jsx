@@ -44,6 +44,10 @@ function MenuHighlights(){
             
             <a href="#menu" className="btn menuHighlights-btn">See the full menu</a>
             </div>
+            
+            <div className="image-divider mt-4">
+                <p className="image-divider-text">Sahtein. <br /> <span>Chakula kitamu.</span></p>
+            </div>
         </div>
     )
 }
