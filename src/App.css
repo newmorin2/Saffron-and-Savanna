@@ -155,6 +155,79 @@ padding: 10px 40px!important;
     margin-top: 15px;
 }
 
+/* Contact */
+.contact-bg{
+    background-color: rgb(246, 237, 218);
+}
+.contact-title{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+.contact-cards{
+    background-color: rgb(246, 237, 218) !important;
+    border: 1px solid rgb(231, 204, 146) !important;
+    border-radius: 4px;
+    padding: 22px 25px;
+    min-height: 145px;
+    transition: 0.3s ease;
+}
+.contact-cards h4{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+.contact-cards p {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+.contact-cards:hover {
+    transform: translateY(-3px);
+}
+.contact-form{
+    background-color: rgb(246, 237, 218) !important;
+    padding: 30px;
+    border: 1px solid rgb(231, 204, 146) !important;
+    height: 100%;
+}
+.form-input-area{
+    background-color: rgb(243, 233, 211) !important;
+    border: 1px solid rgb(231, 204, 146) !important;
+}
+.contact-form .form-label {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #333;
+}
+.contact-form .form-control {
+    padding: 12px;
+    border: 1px solid #ddd5c9;
+    border-radius: 3px;
+    font-size: 0.9rem;
+}
+.contact-form .form-control:focus {
+    border-color: #bd713c;
+    box-shadow: 0 0 0 0.15rem rgba(189, 113, 60, 0.15);
+}
+.contact-form textarea {
+    resize: vertical;
+}
+.contact-btn {
+    background-color: rgb(32, 76, 56) !important;
+    color: white !important;
+    padding: 12px 25px !important;
+    border-radius: 3px !important;
+    font-weight: 500 !important;
+    margin-bottom: 20px;
+}
+.contact-btn:hover {
+    color: white !important;
+    cursor: pointer !important;
+}
+
+
+
 /* All media queries */
 
 /* Tablet */
@@ -189,6 +262,16 @@ padding: 10px 40px!important;
     .openingHours-bg hr {
         width: 80%;
     }
+
+    /* CONTACT */
+    .contact-cards {
+        padding: 18px;
+        min-height: 140px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
 }
 
 /* Mobile */
@@ -209,5 +292,49 @@ padding: 10px 40px!important;
     .openingHours-bg .col-md-6 {
         padding-left: 10px !important;
         padding-right: 10px !important;
+    }
+
+    /* CONTACT */
+    .contact-cards {
+        min-height: auto;
+    }
+    
+    .contact-form {
+        padding: 20px !important;
+    }
+
+    .contact-btn {
+        width: 100% !important;
+    }
+
+    .contact-section .px-5{
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-bottom: 30px !important;
+    }
+
+    .contact-section .px-5{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .contact-section .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .contact-section .col-12 {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .contact-card,
+    .contact-form {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .contact-form {
+        padding: 25px !important ;
     }
 }
