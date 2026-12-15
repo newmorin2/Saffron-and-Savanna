@@ -111,6 +111,7 @@ padding: 10px 40px!important;
 }
 .image-divider-text{
     font-size: 80px;
+    margin-left: 45px;
     color: whitesmoke;
     font-weight: bold;
     padding: 30px;
@@ -276,6 +277,20 @@ padding: 10px 40px!important;
 
 /* Mobile */
 @media (max-width: 767px) {
+    /* INTRO */
+    .intro-cards{
+        margin-bottom: 0px !important;
+    }
+    
+    /* IMAGE DIVIDER */
+    .image-divider-text{
+        font-size: 50px;
+        color: whitesmoke;
+        font-weight: bold;
+        padding: 30px;
+        line-height: 60px;
+    }
+    /* OPENING HOURS */
     .openingHours-bg {
         padding-left: 25px !important;
         padding-right: 25px !important;
