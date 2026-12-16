@@ -8,6 +8,7 @@ import MenuHighlights from './components/MenuHighlights'
 import OurStory from './components/OurStory'
 import OpeningHours from './components/OpeningHours'
 import Contact from './components/Contact'
+import Footer from './components/Footer'
 
 function App() {
   return(
@@ -19,6 +20,7 @@ function App() {
       <OurStory />
       <OpeningHours />
       <Contact />
+      <Footer />
     </div>
   )
 }
