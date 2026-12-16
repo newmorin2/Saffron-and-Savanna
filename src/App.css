@@ -1,6 +1,6 @@
 /* Navbar styling */
 .little-navbar {
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(246, 237, 218,0.8);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
@@ -25,7 +25,7 @@
 }
 
 .menu-btn {
-    background-color: rgb(6, 95, 6) !important;
+    background-color: rgb(32, 76, 56) !important;
     padding: 10px 20px;
     border-radius: 17px !important;
 }
@@ -38,13 +38,20 @@
 
 
 /* Hero */
-.hero-title,.intro-text{
-    color: rgb(187, 67, 24);
+.hero-bg{
+    background-color: rgb(246, 237, 218);
+}
+.hero-title{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 65px;
+}
+.hero-span,.intro-text{
+    color: rgb(223, 103, 56);
 }
 .cta-btn{
-background-color: rgb(6, 95, 6) !important;
-color: whitesmoke !important;
-padding: 10px 40px!important;
+    background-color: rgb(32, 76, 56) !important;
+    color: whitesmoke !important;
+    padding: 10px 40px!important;
 }
 .description img{
     border-radius:270px 270px 0px 0px ;
@@ -260,6 +267,10 @@ padding: 10px 40px!important;
         font-size: 1.05rem;
     }
     
+    /* HERO */
+    .hero-title{
+        font-size: 50px;
+    }
     /* OPENING HOURS */
     .openingHours-title {
         font-size: 2rem;
@@ -300,6 +311,17 @@ padding: 10px 40px!important;
         margin-bottom: 0px !important;
     }
     
+    /* HERO */
+    .hero-title{
+        font-size: 45px;
+    }
+    .cta-btn{
+        margin-bottom: 40px;
+    }
+    .description img{
+        max-height: 400px;
+        width: 100%;
+    }
     /* IMAGE DIVIDER */
     .image-divider-text{
         font-size: 50px;
@@ -308,6 +330,7 @@ padding: 10px 40px!important;
         padding: 30px;
         line-height: 60px;
     }
+
     /* OPENING HOURS */
     .openingHours-bg {
         padding-left: 25px !important;
@@ -328,8 +351,6 @@ padding: 10px 40px!important;
     }
 
     /* STORY */ 
-    
-
     .story-text {
         padding: 15px 5px;
     }
