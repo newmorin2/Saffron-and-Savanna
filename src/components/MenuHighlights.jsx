@@ -3,7 +3,7 @@ function MenuHighlights(){
         <div className="py-5 px-5 menuHighlights-bg">
             <div className="container">
 
-                <p>MENU HIGHLIGHTS</p>
+                <p className="menu-high-small-title">MENU HIGHLIGHTS</p>
                 <h2 className="menuHighlights-title">From the oven, the <br />pot and the grill</h2>
 
                 <div className="row g-4 mt-4">

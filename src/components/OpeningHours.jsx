@@ -4,7 +4,7 @@ function OpeningHours(){
 
             <div className="row g-4 align-items-center">
                 <div className="col-12 col-md-6 px-5 ">
-                    <p>OPENING HOURS</p>
+                    <p className="opening-small-title">OPENING HOURS</p>
                     <h2 className="openingHours-title">Open from first light <br /> to midnight, every day</h2>
                     <h3 className="mt-4">7:00AM - 12:00AM</h3>
                 </div>

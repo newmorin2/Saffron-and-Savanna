@@ -65,6 +65,9 @@
     font-family:'Times New Roman', Times, serif;
     font-size: 40px;
 }
+.intro-small-title{
+    color: rgb(223, 103, 56);
+}
 .intro-cards{
     background-color: rgb(246, 237, 218) !important;
 }
@@ -85,6 +88,9 @@
 .menuHighlights-title{
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
+}
+.menu-high-small-title{
+    color: rgb(223, 103, 56);
 }
 .menuHighlights-card{
     background-color: rgb(243, 234, 213) !important;
@@ -131,6 +137,9 @@
 .story-bg{
     background-color: rgb(246, 237, 218);
 }
+.story-small-title{
+    color: rgb(223, 103, 56);
+}
 .story-image img{
     border-radius:270px 270px 0px 0px ;
     height: 550px;
@@ -156,6 +165,9 @@
     font-size: 40px;
     font-family: 'Times New Roman', Times, serif;
 }
+.opening-small-title{
+    color: rgb(223, 103, 56);
+}
 .openingHours-bg hr {
     width: 65%;
     margin: 20px 0;
@@ -175,6 +187,9 @@
 .contact-title{
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
+}
+.contact-small-title{
+    color: rgb(223, 103, 56);
 }
 .contact-cards{
     background-color: rgb(246, 237, 218) !important;

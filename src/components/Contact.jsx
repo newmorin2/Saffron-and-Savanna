@@ -2,7 +2,7 @@ function Contact(){
     return(
         <div className="py-5 px-5 contact-bg contact-section ">
             <div className="px-5">
-                <p>CONTACT</p>
+                <p className="contact-small-title">CONTACT</p>
                 <h3 className="mb-4  contact-title">Karibu,come say hello</h3>
                 <p className="mb-5">Questions about a table, a catering order or your last visit? <br /> Send us a note and we will get back to you.</p>
             </div>

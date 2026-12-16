@@ -2,7 +2,7 @@ function Intro(){
     return(
         <div className="py-5 pt-5 px-5 text-white intro-bg">
             <div className="container">
-                <p>CEDAR MEETS ACACIA</p>
+                <p className="intro-small-title">CEDAR MEETS ACACIA</p>
                 <h2 className="intro-title">Where the Mediterranean  <br />meets the savannah</h2>
                 <p className="mt-3 mb-5">Our owner brought Lebanon's kitchen to Kenya. The result is a menu that doesn't <br />choose sides: it sits them down together.</p>
                 
