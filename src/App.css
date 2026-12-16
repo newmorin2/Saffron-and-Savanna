@@ -53,6 +53,9 @@
     color: whitesmoke !important;
     padding: 10px 40px!important;
 }
+.cta-btn:hover{
+    background-color: rgb(42, 92, 70) !important;
+}
 .description img{
     border-radius:270px 270px 0px 0px ;
 }
@@ -70,6 +73,10 @@
 }
 .intro-cards{
     background-color: rgb(246, 237, 218) !important;
+}
+.intro-cards:hover{
+    transform: translateY(-3px);
+    transition: 0.3s ease;
 }
 .card-text{
     font-family: 'Times New Roman', Times, serif;
@@ -252,6 +259,7 @@
 .contact-btn:hover {
     color: white !important;
     cursor: pointer !important;
+    background-color: rgb(42, 92, 70) !important;
 }
 
 /* FOOTER */
