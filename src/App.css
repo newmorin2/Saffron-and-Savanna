@@ -126,10 +126,15 @@ padding: 10px 40px!important;
 }
 .story-image img{
     border-radius:270px 270px 0px 0px ;
+    height: 550px;
+    object-fit: cover;
 }
 .story-title{
     font-family: 'Times New Roman', Times, serif;
     font-size: 40px;
+}
+.story-text {
+    padding: 30px 40px;
 }
 .story-text q{
     font-size: 28px;
@@ -264,6 +269,19 @@ padding: 10px 40px!important;
         width: 80%;
     }
 
+    /* STORY */
+    .story-image {
+        margin-bottom: 30px;
+    }
+
+    .story-text {
+        padding: 20px 10px;
+    }
+
+    .story-title {
+        font-size: 2.3rem;
+    }
+
     /* CONTACT */
     .contact-cards {
         padding: 18px;
@@ -309,6 +327,17 @@ padding: 10px 40px!important;
         padding-right: 10px !important;
     }
 
+    /* STORY */ 
+    
+
+    .story-text {
+        padding: 15px 5px;
+    }
+
+    .story-title {
+        font-size: 2rem;
+    }
+    
     /* CONTACT */
     .contact-cards {
         min-height: auto;

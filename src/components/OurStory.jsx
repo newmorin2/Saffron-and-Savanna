@@ -1,8 +1,8 @@
 function OurStory(){
     return(
-        <div id="#OurStory" className=" py-4 px-5 story-bg">
-            <div className="row px-5">
-                <div className="col-12 col-md-6 story-image">
+        <div id="#OurStory" className=" py-5 px-5 story-bg">
+            <div className="row px-0 px-md-3 px-lg-5">
+                <div className="col-12 col-md-6 story-image d-none d-md-block">
                     <img src={`${import.meta.env.BASE_URL}images/restaurant-image.jpg`} alt="food- on-a-table" 
                         className="img-fluid" style={{maxHeight:'600px'}}/>
                 </div>
