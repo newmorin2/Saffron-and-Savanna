@@ -21,9 +21,8 @@ function NavBar(){
                     <div className="navbar-nav mx-auto">
                         <a href="#home" className="nav-link">Home</a>
                         <a href="#menu" className="nav-link">Menu</a>
-                        <a href="#story" className="nav-link">Our Story</a>
+                        <a href="#OurStory" className="nav-link">Our Story</a>
                         <a href="#contact" className="nav-link">Contact</a>
-                        <a href="#visit" className="nav-link">Visit Us</a>
                     </div>
                 </div>
 

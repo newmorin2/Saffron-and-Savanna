@@ -14,12 +14,18 @@ function App() {
   return(
     <div>
       <NavBar />
-      <Hero />
+      <div id="home">
+        <Hero />
+      </div>
       <Intro />
       <MenuHighlights />
-      <OurStory />
+      <div id="OurStory">
+        <OurStory />
+      </div>
       <OpeningHours />
-      <Contact />
+      <div id="contact">
+        <Contact />
+      </div>
       <Footer />
     </div>
   )

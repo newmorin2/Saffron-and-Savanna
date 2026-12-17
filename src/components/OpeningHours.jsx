@@ -18,7 +18,6 @@ function OpeningHours(){
                     <p>EVENING</p>
                     <h5>Shared plates & sweets</h5>
                 <hr />
-                <a href="#visit" className="btn btn-light visit-btn">Plan your visit</a>
                 </div>
             </div>
         </div>
