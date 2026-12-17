@@ -1,3 +1,6 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCookieBite, faFireFlameCurved, faMugHot, faWheatAwn } from "@fortawesome/free-solid-svg-icons";
+
 function MenuHighlights(){
     return(
         <div className="py-5 px-5 menuHighlights-bg">
@@ -11,7 +14,10 @@ function MenuHighlights(){
                     <div className="card menuHighlights-card h-100 p-2">
                         <img src={`${import.meta.env.BASE_URL}images/pita-2.jpeg`} alt="image of pita bread" 
                         className="img-fluid" style={{maxHeight:'600px'}}/>
-                        <p className="mt-4 px-4 text-muted">BAKERY</p>
+                        <p className="mt-4 px-4 text-muted">
+                            <FontAwesomeIcon icon={faWheatAwn} className="me-2" />
+                            BAKERY
+                        </p>
                         <h4 className="px-4 card-text">Manakish zaatar</h4>
                         <p className="px-4 text-muted">Flatbread straight from the oven, brushed with zaatar and olive oil.</p>
                     </div>
@@ -20,7 +26,10 @@ function MenuHighlights(){
                     <div className="card menuHighlights-card h-100 p-2">
                         <img src={`${import.meta.env.BASE_URL}images/coffee.jpg`} alt="image of coffee" 
                         className="img-fluid" style={{maxHeight:'600px'}}/>
-                        <p className="mt-4 px-4 text-muted">COFFEE</p>
+                        <p className="mt-4 px-4 text-muted">
+                            <FontAwesomeIcon icon={faMugHot} className="me-2" />
+                            COFFEE
+                        </p>
                         <h4 className="px-4 card-text">Cardamom Coffee</h4>
                         <p className="px-4 text-muted">Slow-brewed and spiced the way the Lebanese kitchen has always made it.</p>
                     </div>
@@ -29,7 +38,10 @@ function MenuHighlights(){
                     <div className="card menuHighlights-card h-100 p-2">
                         <img src={`${import.meta.env.BASE_URL}images/baklava.jpg`} alt="food- on-a-table" 
                         className="img-fluid" style={{maxHeight:'600px'}}/>
-                        <p className="mt-4 px-4 text-muted">SWEETS</p>
+                        <p className="mt-4 px-4 text-muted">
+                            <FontAwesomeIcon icon={faCookieBite} className="me-2" />
+                            SWEETS
+                        </p>
                         <h4 className="px-4 card-text">Morning Bakes</h4>
                         <p className="px-4 text-muted">Sweet and buttery pastries for a slow start, baked fresh every morning.</p>
                     </div>
@@ -38,7 +50,10 @@ function MenuHighlights(){
                     <div className="card menuHighlights-card h-100 p-2">
                         <img src={`${import.meta.env.BASE_URL}images/lebanese-meat.jpg`} alt="food- on-a-table" 
                         className="img-fluid" style={{maxHeight:'600px'}}/>
-                        <p className="mt-4 px-4 text-muted">GRILL</p>
+                        <p className="mt-4 px-4 text-muted">
+                            <FontAwesomeIcon icon={faFireFlameCurved} className="me-2" />
+                            GRILL
+                        </p>
                         <h4 className="px-4 card-text">Charcoal Grill</h4>
                         <p className=" px-4 text-muted">Smoky, salted and made for sharing, cooked over charcoal the way both countries agree on.</p>
                     </div>

@@ -1,3 +1,7 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faLocationDot } from "@fortawesome/free-solid-svg-icons";
+import { faInstagram } from "@fortawesome/free-brands-svg-icons";
+
 function Footer(){
     return(
         <div className="py-5 px-md-5 px-5 text-white footer-bg">
@@ -24,8 +28,14 @@ function Footer(){
                     </div>
                     <div className="col-12 col-sm-6 col-lg-3 footer-column">
                         <h5>FIND US</h5>
-                        <p>Kenya</p>
-                        <p>Instagram @saffron&savanna</p>
+                        <p>
+                            <FontAwesomeIcon icon={faLocationDot} className="me-2" />
+                            Kenya
+                        </p>
+                        <p>
+                            <FontAwesomeIcon icon={faInstagram} className="me-2" />
+                            Instagram @saffron&savanna
+                        </p>
                     </div>
                     <hr className="footer-divider mt-5" />
                     <div className="text-center mt-4">

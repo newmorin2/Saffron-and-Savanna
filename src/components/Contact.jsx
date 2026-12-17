@@ -1,3 +1,5 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faLocationDot, faClock, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 function Contact(){
     return(
         <div className="py-5 px-5 contact-bg contact-section ">
@@ -11,15 +13,24 @@ function Contact(){
                 <div className="col-12 col-md-5 px-5">
                     <div className="d-flex flex-column gap-3">
                         <div className="card h-100 contact-cards p-4">
-                            <h4 className="contact-text">Find Us</h4>
+                            <h4 className="contact-text">
+                                <FontAwesomeIcon icon={faLocationDot} className="me-2" />
+                                Find Us
+                            </h4>
                             <p className="text-muted">Our location and menu live on Instagram.</p>
                         </div>
                         <div className="card h-100 contact-cards p-4">
-                            <h4 className="contact-text">Say hello</h4>
+                            <h4 className="contact-text">
+                                <FontAwesomeIcon icon={faEnvelope} className="me-2" />
+                                Say hello
+                            </h4>
                             <p className="text-muted">Use the form and a member of the team will reply to your email.</p>
                         </div>
                         <div className="card h-100 contact-cards p-4">
-                            <h4 className="contact-text">Opening Hours</h4>
+                            <h4 className="contact-text">
+                                <FontAwesomeIcon icon={faClock} className="me-2" />
+                                Opening Hours
+                            </h4>
                             <p className="text-muted">7:00 AM – 12:00 AM <br /> Every day of the week</p>
                         </div>
                     </div>
