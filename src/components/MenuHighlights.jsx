@@ -1,8 +1,10 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCookieBite, faFireFlameCurved, faMugHot, faWheatAwn } from "@fortawesome/free-solid-svg-icons";
+import ScrollReveal from "./ScrollReveal";
 
 function MenuHighlights(){
     return(
+        <ScrollReveal >
         <div className="py-5 px-5 menuHighlights-bg">
             <div className="container">
 
@@ -67,6 +69,7 @@ function MenuHighlights(){
                 <p className="image-divider-text">Sahtein. <br /> <span>Chakula kitamu.</span></p>
             </div>
         </div>
+        </ScrollReveal>
     )
 }
 export default MenuHighlights

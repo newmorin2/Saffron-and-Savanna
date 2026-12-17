@@ -1,7 +1,61 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faLocationDot, faClock, faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { useState } from "react";
+import ScrollReveal from "./ScrollReveal";
+
 function Contact(){
+    const [name,setName] = useState('')
+    const [email,setEmail] = useState('')
+    const [phone,setPhone] = useState('')
+    const [message,setMessage] = useState('')
+    const [successMessage,setSuccessMessage] = useState('')
+    const [errorMessage,setErrorMessage] = useState('')
+    const [loading,setLoading] = useState(false)
+
+    async function formSubmit(event){
+        event.preventDefault()
+        setSuccessMessage('')
+        setErrorMessage('')
+
+        if(name.trim() === '' || email.trim() === '' || message.trim() === ''){
+            setErrorMessage('Please complete all required fields.')
+            return
+        }
+        setLoading(true)
+
+        try {
+            const response = await fetch('https://formspree.io/f/mdezdvpj', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    name,
+                    email,
+                    phone,
+                    message
+                })
+            })
+
+            if(response.ok){
+                setSuccessMessage('Thank you! Your message has been sent successfully.')
+                setName('')
+                setEmail('')
+                setPhone('')
+                setMessage('')
+            } else {
+                setErrorMessage('Something went wrong. Please try again.')
+            }
+
+        } catch(error) {
+            setErrorMessage('Unable to submit your message. Please try again.')
+        } finally {
+            setLoading(false)
+        }
+    }
     return(
+        <ScrollReveal >
         <div className="py-5 px-5 contact-bg contact-section ">
             <div className="px-5">
                 <p className="contact-small-title">CONTACT</p>
@@ -37,13 +91,15 @@ function Contact(){
                 </div>
 
                 <div className="col-12 col-md-6">
-                        <form action="#" className="form-control contact-form">
+                        <form action="#" className="form-control contact-form" onSubmit={formSubmit}>
 
                             <div className="mb-3">
                                 <label htmlFor="name" className="form-label">Name</label>
                                 <input 
                                     type="text" 
                                     id="name"
+                                    value={name}
+                                    onChange={(event)=>setName(event.target.value)}
                                     className="form-control form-input-area"
                                     placeholder="Your name"
                                 />
@@ -54,6 +110,8 @@ function Contact(){
                                 <input 
                                     type="email" 
                                     id="email"
+                                    value={email}
+                                    onChange={(event)=>setEmail(event.target.value)}
                                     className="form-control form-input-area"
                                     placeholder="you@example.com"
                                 />
@@ -64,6 +122,8 @@ function Contact(){
                                 <input 
                                     type="tel" 
                                     id="phone"
+                                    value={phone}
+                                    onChange={(event)=>setPhone(event.target.value)}
                                     className="form-control form-input-area"
                                     placeholder="+254"
                                 />
@@ -75,17 +135,22 @@ function Contact(){
                                     id="message"
                                     className="form-control form-input-area"
                                     rows="5"
+                                    value={message}
+                                    onChange={(event)=>setMessage(event.target.value)}
                                     placeholder="Tell us how we can help"
                                 ></textarea>
                             </div>
 
-                            <button type="submit" className="btn contact-btn">
-                                Send Message →
+                            <button type="submit" className="btn contact-btn" disabled={loading}>
+                                {loading ? 'Sending...' : 'Send Message →'}
                             </button>
+                            {successMessage && <p className="text-success">{successMessage}</p>}
+                            {errorMessage && <p className="text-danger"></p>}
                         </form>
                 </div>
             </div>
         </div>
+        </ScrollReveal>
     )
 }
 export default Contact

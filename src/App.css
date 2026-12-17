@@ -1,3 +1,17 @@
+html {
+    scroll-behavior: smooth;
+}
+/* SCROLL REVEAL ANIMATION */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.scroll-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* Navbar styling */
 .little-navbar {
     background: rgba(246, 237, 218,0.8);
@@ -36,8 +50,24 @@
     border: 1px solid !important;
 }
 
-
 /* Hero */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hero-text {
+    animation: fadeUp 1.5s ease forwards;
+}
+
+.description img {
+    animation: fadeUp 1.2s ease forwards;
+}
 .hero-bg{
     background-color: rgb(246, 237, 218);
 }
@@ -102,7 +132,18 @@
 .menuHighlights-card{
     background-color: rgb(243, 234, 213) !important;
     border: 1px solid rgb(231, 204, 146) !important;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.menuHighlights-card:hover {
+    transform: translateY(-6px);
+}
+.menuHighlights-card img {
+    transition: transform 0.5s ease;
+}
 
+.menuHighlights-card:hover img {
+    transform: scale(1);
 }
 .menuHighlights-btn{
     background-color: rgb(32, 76, 56) !important;
