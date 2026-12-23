@@ -8,7 +8,7 @@ function Hero(){
                         One table.</span>
                         </h2>
                         <p className="mt-4 text-muted">Fresh-baked manakish from the oven, cardamom coffee, mezze made to share, and the warmth of a Beirut kitchen, served with Kenyan hospitality from sunrise until midnight.</p>
-                        <button className="btn mt-3 cta-btn">Explore the menu</button>
+                        <a href="#menu" className="btn cta-btn">Explore the menu</a>
                     </div>
                     <div className="col-12 col-md-6 description">
                         <img src={`${import.meta.env.BASE_URL}images/lebanese-food.jpg`} alt="food- on-a-table" 
